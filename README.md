@@ -84,7 +84,7 @@ docker run -p 2718:2718 -v $(pwd):/app -w /app oven/bun:1.3.0-alpine bun dev
 ```bash
 bun install
 bun run build
-bun start        # serves the built app (default port 2718, see PORT)
+bun start        # serves the built app (port 3000 by default; set PORT, e.g. PORT=2718 as in the Docker image)
 ```
 
 ### Tests
