@@ -8,6 +8,9 @@
 ## Features
 
 - **GitHub Integration** - Import issues from GitHub repositories with filtering support
+- **Local Projects** - Create boards without a GitHub repository
+- **Gantt Overview** - Timeline view of issues by created/closed date
+- **Import / Export** - Back up and move projects as JSON files
 - **Drag & Drop** - Intuitive card and column reordering with visual feedback
 - **Custom Columns** - Create and manage custom project columns beyond the standard workflow
 - **Persistent State** - All data is automatically saved and restored between sessions
@@ -75,6 +78,20 @@ docker run -p 2718:2718 -v $(pwd):/app -w /app oven/bun:1.3.0-alpine bun dev
    ```bash
    bun dev
    ```
+
+### Production Build (Local)
+
+```bash
+bun install
+bun run build
+bun start        # serves the built app (default port 2718, see PORT)
+```
+
+### Tests
+
+```bash
+bun test
+```
 
 ## License
 
